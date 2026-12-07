@@ -1,0 +1,13 @@
+# scan output
+reports/
+*.report.json
+*.report.md
+report*.json
+out*.json
+# python
+__pycache__/
+*.pyc
+# never commit env files
+.env
+.env.*
+!.env.example
